@@ -1,0 +1,18 @@
+[project]
+name = "python-typecheck-benchmark"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+
+[tool.pyright]
+pythonVersion = "3.12"
+typeCheckingMode = "standard"
+
+[tool.ty.environment]
+python-version = "3.12"
+
+[tool.zuban]
+python_version = "3.12"
