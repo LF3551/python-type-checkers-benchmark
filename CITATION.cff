@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "ty 1.0 vs. Pyrefly vs. Zuban vs. Pyright vs. mypy: The Python Type Checker Benchmark — Reproducible Benchmark (python-type-checkers-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/python-type-checkers-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/programming/ty-vs-pyrefly-vs-zuban-vs-pyright-vs-mypy"
+license: MIT
+date-released: "2026-12-02"
+preferred-citation:
+  type: article
+  title: "ty 1.0 vs. Pyrefly vs. Zuban vs. Pyright vs. mypy: The Python Type Checker Benchmark"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/programming/ty-vs-pyrefly-vs-zuban-vs-pyright-vs-mypy"
